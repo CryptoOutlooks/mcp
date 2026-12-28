@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cryptooutlooks/signals",
+  "title": "Crypto Outlooks",
+  "description": "Crypto market data for AI agents: derivatives, funding, ETF flows, news, plus openly scored calls",
+  "version": "1.0.1",
+  "websiteUrl": "https://cryptooutlooks.com/agents/features",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cryptooutlooks.com/mcp"
+    }
+  ]
+}

@@ -155,3 +155,8 @@ Settings → Connectors (developer mode) → Create → MCP server URL `https://
 - Calls are the same for everyone and are not personal investment advice.
 - Crypto Outlooks is not paid by any project, exchange or promoter to cover a coin.
 - Contact: contact@cryptooutlooks.com
+
+
+## Follow
+
+[Website](https://cryptooutlooks.com) · [X](https://x.com/CryptoOutlooks) · [Telegram](https://t.me/cryptooutlooks) · [Threads](https://www.threads.com/@cryptooutlooks) · [Bluesky](https://bsky.app/profile/cryptooutlooks.com) · [YouTube](https://www.youtube.com/@cryptooutlooks) · [TikTok](https://www.tiktok.com/@cryptooutlooks) · [Instagram](https://www.instagram.com/cryptooutlooks/) · [Facebook](https://www.facebook.com/cryptooutlooks) · [LinkedIn](https://www.linkedin.com/company/cryptooutlooks)

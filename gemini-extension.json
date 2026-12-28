@@ -1,0 +1,10 @@
+{
+  "name": "crypto-outlooks",
+  "version": "1.0.0",
+  "description": "Crypto market data and openly scored crypto calls from Crypto Outlooks: remote MCP server, no key, read-only",
+  "mcpServers": {
+    "crypto-outlooks": {
+      "httpUrl": "https://mcp.cryptooutlooks.com/mcp"
+    }
+  }
+}

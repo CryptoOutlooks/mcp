@@ -2,6 +2,8 @@
 
 Crypto market data for AI agents, plus a public record of openly scored crypto calls.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cryptooutlooks-mcp-1fd4ad24/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cryptooutlooks-mcp-1fd4ad24)
+
 **Endpoint:** `https://mcp.cryptooutlooks.com/mcp` (Streamable HTTP, read-only, no key needed)
 **Docs:** https://cryptooutlooks.com/agents/features
 **Official MCP Registry:** `com.cryptooutlooks/signals`
